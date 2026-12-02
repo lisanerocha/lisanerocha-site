@@ -48,6 +48,11 @@ p:last-child { margin-bottom: 0; }
 .logo .cal-l { margin-right: 0; }   /* o L não corta o "isane" */
 .logo .cal-r { margin-right: -.18em; }  /* o "ocha" encosta no R */
 .logo { font: italic 400 1em/1 var(--serif); letter-spacing: -.055em; white-space: nowrap; }
+/* desktop: "isane" e "ocha" sobem um pouco para o laço do L não cortar o "i"; as iniciais ficam no lugar */
+@media (min-width: 760px) {
+  .logo { display: inline-block; position: relative; top: -.18em; }
+  .logo .cal { top: .38em; }
+}
 .lbl { font: 400 var(--f-lbl)/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin: 0; }
 .h1 { font: italic 400 var(--f-h1)/1.04 var(--serif); letter-spacing: -.025em; margin: 0; padding-top: .12em; }
 .h2 { font: italic 400 var(--f-h2)/1.05 var(--serif); letter-spacing: -.02em; margin: 0; padding-top: .1em; }
@@ -211,6 +216,8 @@ p:last-child { margin-bottom: 0; }
   .row .cell { flex: none; width: 100%; }
   .row-many { flex-direction: row; flex-wrap: wrap; }
   .row-many .cell { width: calc(50% - var(--gap) / 2); }
+  /* peça que sobra sozinha na linha: tamanho normal, sem vazio ao lado */
+  .row-many .cell:last-child:nth-child(odd) { width: 100%; }
 }
 .vid { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #111; cursor: pointer; color: #fff; }
 .vid img { width: 100%; height: 100%; object-fit: cover; opacity: .85; transition: opacity .3s, transform .9s var(--ease); }

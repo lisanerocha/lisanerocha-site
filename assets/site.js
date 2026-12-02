@@ -109,9 +109,9 @@
       if (m !== mode) { wheel.classList.remove('is-' + mode); }
       mode = m; wheel.classList.add('is-' + mode);
       var n = NATIVE[mode];
-      /* ocupa a largura da tela (no celular, passa um pouco das bordas: as cartas de trás saem de quadro),
+      /* ocupa a largura da tela (no celular, cabe inteiro, sem cartas cortadas nas bordas),
          limitado pela altura para o nome e o "brazilian copywriter" continuarem visíveis */
-      var fill = mode === 'm' ? 1.4 : mode === 't' ? 1.25 : 1;
+      var fill = mode === 'm' ? 1.12 : mode === 't' ? 1.25 : 1;
       scale = Math.min(w * fill / n[0], n[2], Math.max(innerHeight * (mode === 'm' ? 0.42 : 0.6), 200) / n[1]);
       wheel.style.setProperty('--ws', scale.toFixed(4));
       /* o palco tem sobra em cima e embaixo: corta a sobra para o carrossel encostar no nome */
