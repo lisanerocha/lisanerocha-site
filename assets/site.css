@@ -44,15 +44,12 @@ p:last-child { margin-bottom: 0; }
 
 .cal { font-family: var(--script); font-weight: 400; font-style: normal; font-size: 1.06em; line-height: 0; position: relative; top: .16em; margin-right: -.03em; }
 /* no logo a inicial é maior e desce mais, como no original da Lis */
-.logo .cal { font-size: 1.27em; top: .2em; margin-right: -.06em; }
-.logo .cal-l { margin-right: 0; }   /* o L não corta o "isane" */
-.logo .cal-r { margin-right: -.18em; }  /* o "ocha" encosta no R */
-.logo { font: italic 400 1em/1 var(--serif); letter-spacing: -.055em; white-space: nowrap; }
-/* desktop: "isane" e "ocha" sobem um pouco para o laço do L não cortar o "i"; as iniciais ficam no lugar */
-@media (min-width: 760px) {
-  .logo { display: inline-block; position: relative; top: -.18em; }
-  .logo .cal { top: .38em; }
-}
+/* "isane" e "ocha" sobem só um pouco (iniciais ficam no lugar) e ganham um respiro lateral:
+   o "i" não cruza o laço do L e o "o" não cruza a perna do R. Igual em todas as telas. */
+.logo { font: italic 400 1em/1 var(--serif); letter-spacing: -.055em; white-space: nowrap; display: inline-block; position: relative; top: -.06em; }
+.logo .cal { font-size: 1.27em; top: .26em; margin-right: -.06em; }
+.logo .cal-l { margin-right: .06em; }
+.logo .cal-r { margin-right: -.03em; }
 .lbl { font: 400 var(--f-lbl)/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin: 0; }
 .h1 { font: italic 400 var(--f-h1)/1.04 var(--serif); letter-spacing: -.025em; margin: 0; padding-top: .12em; }
 .h2 { font: italic 400 var(--f-h2)/1.05 var(--serif); letter-spacing: -.02em; margin: 0; padding-top: .1em; }
